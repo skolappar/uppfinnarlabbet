@@ -42,7 +42,7 @@
         { q: 'Kotten kan inte läsa när det blir mörkt i rummet.',
           steg: ['Kotten märker att det är för mörkt vid hyllan',
                  'Kotten sätter en lampa med ledljus på hyllan',
-                 'Kotten läser en hel sida utan att blunda'],
+                 'Kotten läser en hel sida utan att kisa'],
           ikon: 'lampa' }
       ]
     },
@@ -53,7 +53,7 @@
       uppgifter: [
         { q: 'Kotten vinglar när han sitter på sin stol.',
           steg: ['Kotten märker att stolen vickar när han lutar sig',
-                 'Kotten tittar på hur andra stolar har fyra ben och snedstreck',
+                 'Kotten tittar på hur andra stolar har fyra ben och snedstag',
                  'Kotten bygger en stol med fyra ben och kryss under sitsen',
                  'Kotten sitter och vickar och stolen står still'],
           ikon: 'stol' },

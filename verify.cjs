@@ -24,7 +24,7 @@ D.nivaer.forEach((nv, ni) => {
     });
     if (!/märker|letar|ligger|vissnar|trasslar|orkar|blandar|blir blöt/.test(u.steg[0]))
       fel.push(`${id}: första steget är inte ett behov`);
-    if (!/ser att|står still|håller|stannar|torr|lever|rätt|fred|kvar|stadigt|utan trassel|pallen|blunda|går sönder|ramlar/.test(u.steg[u.steg.length - 1]))
+    if (!/ser att|står still|håller|stannar|torr|lever|rätt|fred|kvar|stadigt|utan trassel|pallen|kisa|går sönder|ramlar/.test(u.steg[u.steg.length - 1]))
       fel.push(`${id}: sista steget är inte ett utprövande`);
     if (ANTAL[ni] >= 4 && !/tittar på|tar reda på|undersöker|jämför|mäter/.test(u.steg[1]))
       fel.push(`${id}: andra steget är ingen undersökning`);

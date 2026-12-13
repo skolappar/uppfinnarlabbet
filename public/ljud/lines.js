@@ -26,12 +26,10 @@ window.__ROST = {
  "Kotten kan inte läsa när det blir mörkt i rummet.": "b97b0c7691",
  "Kotten märker att det är för mörkt vid hyllan": "a7557e5bde",
  "Kotten sätter en lampa med ledljus på hyllan": "76a952a003",
- "Kotten läser en hel sida utan att blunda": "755506b6aa",
  "Nivå 2. Fyra steg. Nu tar Kotten reda på hur andra har löst liknande saker innan han bygger. Tryck på stegen i rätt ordning.": "72f0b600ca",
  "Först behovet, sedan undersökningen, sedan bygget och sist provet.": "9640082539",
  "Kotten vinglar när han sitter på sin stol.": "747772ae41",
  "Kotten märker att stolen vickar när han lutar sig": "5584b128c3",
- "Kotten tittar på hur andra stolar har fyra ben och snedstreck": "d10c6f1e5e",
  "Kotten bygger en stol med fyra ben och kryss under sitsen": "e746d55126",
  "Kotten sitter och vickar och stolen står still": "196c9162db",
  "Fåglarna får inget att äta på vintern.": "d5a9e0bf46",
@@ -91,7 +89,6 @@ window.__ROST = {
  "Klart! Alla steg kom i rätt ordning. Kotten är ute i blåst och känner att den håller värmen.": "f6cdf64897",
  "Klart! Alla steg kom i rätt ordning. Kotten går över isen och står stadigt.": "e3eb06b5ed",
  "Klart! Alla steg kom i rätt ordning. Kotten skakar väskan upp och ner och böckerna stannar.": "a1f24aa1b7",
- "Klart! Alla steg kom i rätt ordning. Kotten läser en hel sida utan att blunda.": "18ae377e6c",
  "Inte det första. Först behovet, sedan undersökningen, sedan bygget och sist provet.": "572fbe242e",
  "Klart! Alla steg kom i rätt ordning. Kotten sitter och vickar och stolen står still.": "44ededcb0a",
  "Klart! Alla steg kom i rätt ordning. Kotten väntar och ser att fåglarna kan äta i fred.": "294f906091",
@@ -103,5 +100,8 @@ window.__ROST = {
  "Klart! Alla steg kom i rätt ordning. Kotten sorterar en veckas sopor och allt hamnar rätt.": "1e86ef7282",
  "Klart! Alla steg kom i rätt ordning. Kotten stoppar lurarna i fickan och tar upp dem utan trassel.": "713fc0dcf6",
  "Klart! Alla steg kom i rätt ordning. Kotten är borta en vecka och blomman lever.": "5027606682",
- "Klart! Alla steg kom i rätt ordning. Kotten sitter på pallen vid hållplatsen.": "1be09c00dc"
+ "Klart! Alla steg kom i rätt ordning. Kotten sitter på pallen vid hållplatsen.": "1be09c00dc",
+ "Kotten tittar på hur andra stolar har fyra ben och snedstag": "f1f31079cc",
+ "Kotten läser en hel sida utan att kisa": "84f9f4a617",
+ "Klart! Alla steg kom i rätt ordning. Kotten läser en hel sida utan att kisa.": "42fa386627"
 };
